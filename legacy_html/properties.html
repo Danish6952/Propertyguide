@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties for Sale | Property Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar" style="background-color: var(--clr-white); box-shadow: var(--shadow-sm);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-building-columns"></i></span>
+                <div class="logo-text">
+                    <h1>Property Guide</h1>
+                    <p>Real Estate Consultants</p>
+                </div>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="properties.html" class="active">Properties</a>
+                <a href="index.html#dha-projects">DHA Projects</a>
+                <a href="index.html#blog">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:+923000000000" class="phone-link">
+                    <i class="fa-solid fa-phone"></i> +92 300 0000000
+                </a>
+                <a href="https://wa.me/923000000000" class="btn btn-primary whatsapp-btn">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div style="background-color: var(--clr-navy); padding: 80px 0 40px; text-align: center;">
+        <h1 style="color: var(--clr-white); font-family: var(--font-heading); font-size: 3rem;">Properties for Sale</h1>
+        <p style="color: #cbd5e1; font-size: 1.1rem; margin-top: 15px;">Browse our extensive portfolio of premium residential and commercial properties.</p>
+    </div>
+
+    <div class="container" style="padding: 60px 0; display: flex; gap: 40px; flex-wrap: wrap;">
+        
+        <!-- Sidebar -->
+        <aside style="flex: 1; min-width: 280px;">
+            <div style="background: var(--clr-white); padding: 30px; border-radius: 12px; box-shadow: var(--shadow-md);">
+                <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--clr-navy); margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid #e2e8f0;">
+                    <i class="fa-solid fa-sliders"></i> Advanced Filters
+                </h3>
+                
+                <form class="contact-form">
+                    <div class="form-group" style="margin-bottom: 20px;">
+                        <label style="display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">Search Keyword</label>
+                        <input type="text" placeholder="e.g. Phase 6" style="background: #f8fafc;">
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 20px;">
+                        <label style="display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">City/Location</label>
+                        <select style="background: #f8fafc;">
+                            <option value="">All Locations</option>
+                            <option value="dha-lahore">DHA Lahore</option>
+                            <option value="new-metro">New Metro City</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 20px;">
+                        <label style="display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">Property Type</label>
+                        <select style="background: #f8fafc;">
+                            <option value="">All Types</option>
+                            <option value="house">House/Villa</option>
+                            <option value="plot">Plot</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 30px;">
+                        <label style="display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">Max Price</label>
+                        <select style="background: #f8fafc;">
+                            <option value="">Any Price</option>
+                            <option value="5cr">Under 5 Crore</option>
+                            <option value="15cr">Under 15 Crore</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Apply Filters</button>
+                </form>
+            </div>
+        </aside>
+
+        <!-- Grid -->
+        <main style="flex: 3; min-width: 60%;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                <p style="color: var(--clr-gray); font-weight: 500;">Showing 3 results</p>
+                <select style="padding: 10px 15px; border: 1px solid #e2e8f0; border-radius: 6px; outline: none; background: var(--clr-white);">
+                    <option>Newest First</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="properties-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+                
+                <!-- Property Card 1 -->
+                <div class="property-card">
+                    <div class="property-img-wrapper">
+                        <div class="property-badge">For Sale</div>
+                        <img src="/home/raja/.gemini/antigravity-ide/brain/6a4a68b3-0b5d-4c37-a352-296ff4b2cb34/property_1_1784150298672.png" alt="Modern 1 Kanal Villa">
+                        <div class="property-price">PKR 12.5 Crore</div>
+                    </div>
+                    <div class="property-details">
+                        <h3 class="property-title">Modern 1 Kanal Villa</h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> DHA Phase 6, Lahore</p>
+                        <div class="property-specs">
+                            <div class="spec"><i class="fa-solid fa-bed"></i> 5 Beds</div>
+                            <div class="spec"><i class="fa-solid fa-bath"></i> 6 Baths</div>
+                            <div class="spec"><i class="fa-solid fa-vector-square"></i> 1 Kanal</div>
+                        </div>
+                    </div>
+                    <div class="property-footer">
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card">
+                    <div class="property-img-wrapper">
+                        <div class="property-badge">Hot Deal</div>
+                        <img src="/home/raja/.gemini/antigravity-ide/brain/6a4a68b3-0b5d-4c37-a352-296ff4b2cb34/plot_aerial_1784150561914.png" alt="6 Marla Plot">
+                        <div class="property-price">PKR 1.2 Crore</div>
+                    </div>
+                    <div class="property-details">
+                        <h3 class="property-title">6 Marla Plot Paradise Hills</h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Paradise Hills, Islamabad</p>
+                        <div class="property-specs">
+                            <div class="spec"><i class="fa-solid fa-vector-square"></i> 6 Marla</div>
+                        </div>
+                    </div>
+                    <div class="property-footer">
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 -->
+                <div class="property-card">
+                    <div class="property-img-wrapper">
+                        <div class="property-badge">For Sale</div>
+                        <img src="/home/raja/.gemini/antigravity-ide/brain/6a4a68b3-0b5d-4c37-a352-296ff4b2cb34/property_3_1784150317293.png" alt="2 Kanal Estate">
+                        <div class="property-price">PKR 25 Crore</div>
+                    </div>
+                    <div class="property-details">
+                        <h3 class="property-title">Ultra Modern 2 Kanal Estate</h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> DHA Phase 8, Lahore</p>
+                        <div class="property-specs">
+                            <div class="spec"><i class="fa-solid fa-bed"></i> 6 Beds</div>
+                            <div class="spec"><i class="fa-solid fa-bath"></i> 7 Baths</div>
+                            <div class="spec"><i class="fa-solid fa-vector-square"></i> 2 Kanal</div>
+                        </div>
+                    </div>
+                    <div class="property-footer">
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><i class="fa-solid fa-building-columns"></i></span>
+                        <h2>Property Guide</h2>
+                    </div>
+                    <p>Your premium real estate consultants in Pakistan, specializing in DHA Lahore and New Metro City projects.</p>
+                </div>
+                
+                <div class="footer-col links-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="properties.html">Properties</a></li>
+                        <li><a href="index.html#dha-projects">DHA Projects</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col contact-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> DHA Phase 6, Main Boulevard, Lahore</li>
+                        <li><i class="fa-solid fa-phone"></i> +92 300 0000000</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@propertyguide.com.pk</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Property Guide Real Estate Consultants. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
